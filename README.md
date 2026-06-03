@@ -33,4 +33,4 @@ Built as my first AI/ML project using Python and Streamlit.
 
 ## Author
 Vedansh Agrawal
-BTech CSE (AI/ML) | 2nd Year
+BTech CSE (AI/ML) |
